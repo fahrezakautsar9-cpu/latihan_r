@@ -21,3 +21,5 @@ gitcreds::gitcreds_set()
 min(mtcars$mpg)
 plot(mtcars$cyl)
 >>>>>>> kucing
+
+mean(mtcars$cyl)
