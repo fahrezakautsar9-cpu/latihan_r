@@ -5,3 +5,6 @@ max(mtcars$mpg)
 
 print("Halo gi")
 summary(cars)
+mean(cars)
+mean(cars$mpg)
+hist(mtcars$mpg)
